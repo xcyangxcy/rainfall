@@ -1,0 +1,6 @@
+{
+  "name": "中国降水量与洪涝灾害可视化研判系统",
+  "description": "基于2019-2024年中国省级实测年隆雨量、作物农业受灾与房屋倒损指标，交叉展现雨害、灾害阈值和防范水平的智能化、全栈式可交互可视化系统。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
